@@ -1,4 +1,10 @@
 # Regenerating HULL (UE4SS)
+[简体中文完整说明](README_zh-CN.md) · [下载 v1.2.0](../../releases/tag/v1.2.0)
+
+《僚机计划》自动回血 MOD。默认在 HULL 低于 80 且受击约一秒后开始恢复，每秒回复 1 HULL，修到 80 停止，无单次出击额度。可在 config.ini 中自定义。
+
+首次安装 UE4SS 请选 **All-in-One**，已有可用 UE4SS 4.0.0 请选 **Standalone**。中文说明涵盖参数、安装、停用、卸载和兼容性。
+
 
 Regenerating HULL restores the local player's aircraft by 1 HULL per second when HULL is below 80. The first point is restored about one second after the most recent hit. Regeneration stops at 80 HULL and has no per-sortie budget.
 
