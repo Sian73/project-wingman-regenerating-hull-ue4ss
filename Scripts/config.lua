@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT OR WTFPL
+
 local Config = {}
 
 Config.defaults = {

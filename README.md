@@ -1,4 +1,7 @@
 # Regenerating HULL (UE4SS)
+
+[![License: MIT OR WTFPL](https://img.shields.io/badge/License-MIT%20OR%20WTFPL-blue.svg)](#licensing)
+
 [简体中文完整说明](README_zh-CN.md) · [下载 v1.2.0](../../releases/tag/v1.2.0)
 
 《僚机计划》自动回血 MOD。默认在 HULL 低于 80 且受击约一秒后开始恢复，每秒回复 1 HULL，修到 80 停止，无单次出击额度。可在 config.ini 中自定义。
@@ -71,6 +74,8 @@ Some of Sector D2’s longer Project Wingman missions lack reasonable mid-missio
 
 Thanks to fairport for creating the [Regenerating Health Cheat Engine table](https://www.nexusmods.com/projectwingman/mods/349) and inspiring this mod.
 
+<a name="licensing"></a>
+
 ## Authors, disclosure, and license
 
 - Sian73 / PARALLAX: gameplay design, requirements, release decisions, and in-game acceptance testing.
@@ -79,8 +84,8 @@ Thanks to fairport for creating the [Regenerating Health Cheat Engine table](htt
 
 Generative AI produced the majority of this project's Lua implementation and documentation.
 
-This independent implementation is released under the MIT License by Sian73 / PARALLAX. See `LICENSE.txt`, `AUTHORS.md`, and `PROVENANCE.md`.
+Sian73 / PARALLAX offers the original code, configuration, and documentation of Regenerating HULL under your choice of the [MIT License](LICENSE.txt) or the [Do What The Fuck You Want To Public License, Version 2](LICENSE-WTFPL) (WTFPL v2). See [AUTHORS.md](AUTHORS.md) and [PROVENANCE.md](PROVENANCE.md).
 
-You’re welcome to use, modify, fork, and redistribute the mod under MIT. Keep the copyright and license notices with copies or substantial portions of the software.
+You’re welcome to use, modify, fork, and redistribute the mod under either license. If you choose MIT, include its copyright and permission notices in all copies or substantial portions of the software.
 
-See `THIRD_PARTY_NOTICES.md` in All-in-One for the bundled UE4SS runtime and its separate license.
+UE4SS and other third-party components in the All-in-One package retain their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

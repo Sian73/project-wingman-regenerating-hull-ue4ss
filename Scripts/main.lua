@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT OR WTFPL
+
 local UEHelpers = require("UEHelpers")
 local ConfigLoader = require("config")
 

@@ -1,5 +1,7 @@
 # 僚机计划自动回血 MOD（UE4SS）
 
+[![License: MIT OR WTFPL](https://img.shields.io/badge/License-MIT%20OR%20WTFPL-blue.svg)](#licensing)
+
 本 MOD 在玩家战机 HULL 低于 80 时，每秒恢复 1 HULL；最后一次受击约一秒后恢复第一点，修到 80 后停止，没有单次出击额度限制。
 
 ## 默认行为
@@ -63,6 +65,8 @@ Sector D2 设计的一些单次任务流程很长，却缺少合理的中途检�
 
 感谢 fairport 制作的 [自动回血 Cheat Engine 作弊表](https://www.nexusmods.com/projectwingman/mods/349)，它给了这个 MOD 最初的玩法灵感。
 
+<a name="licensing"></a>
+
 ## 作者、AI 声明与许可
 
 - Sian73 / PARALLAX：玩法设计、需求定义、发行决策与实机验收。
@@ -71,8 +75,8 @@ Sector D2 设计的一些单次任务流程很长，却缺少合理的中途检�
 
 生成式 AI 产出了本项目大部分 Lua 实现和文档。
 
-本独立实现由 Sian73 / PARALLAX 以 MIT License 免费发布。完整信息见 `LICENSE.txt`、`AUTHORS.md` 和 `PROVENANCE.md`。
+Sian73 / PARALLAX 免费发布本 MOD。对于本项目的原创代码、配置和文档，你可以任选 [MIT 许可证](LICENSE.txt) 或 [WTFPL 第二版](LICENSE-WTFPL)（Do What The Fuck You Want To Public License）。作者及来源信息见 [AUTHORS.md](AUTHORS.md) 和 [PROVENANCE.md](PROVENANCE.md)。
 
-欢迎按 MIT 许可使用、修改、派生和再分发。分发软件副本或其中的实质性部分时，请保留版权及许可证声明。
+欢迎按所选许可证使用、修改、派生和再分发。如果选择 MIT，请在所有软件副本或软件的实质性部分中保留版权及许可声明。
 
-完整包附带的 UE4SS 运行库及独立许可见 `THIRD_PARTY_NOTICES.md`。
+完整包附带的 UE4SS 运行库及其他第三方组件仍遵循各自的许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
