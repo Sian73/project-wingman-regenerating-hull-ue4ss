@@ -66,7 +66,16 @@ The mod uses reflected Blueprint class and property names, not fixed memory addr
 
 Version 1.2.0 includes a compatibility guard. If required properties cannot be read or a HULL write cannot be verified, the mod blocks all further writes for that sortie and records the reason in `UE4SS.log`. See `COMPATIBILITY.md` for details and update-report instructions.
 
-Do not run this together with another regeneration, health lock, or damage-processing Lua mod. `GA10Durability` also writes the GA-10's HULL and will overlap with this mod when both are enabled.
+Preliminary in-game testing by the maintainer has confirmed that this mod can run alongside [GA-10 Durability](https://github.com/Sian73/project-wingman-ga10-durability) when both mods are correctly enabled in UE4SS. However, comprehensive compatibility testing has not been completed. Both mods write to HULL when flying the GA-10, and their effects may interact.
+
+Official game modifiers, including Glass Cannon, have not been tested with this mod. Avoid combining it with other untested regeneration, health lock, or damage-processing Lua mods. Compatibility reports are welcome via [GitHub Issues](https://github.com/Sian73/project-wingman-regenerating-hull-ue4ss/issues).
+
+To enable both mods, use Standalone for the second mod if UE4SS 4.0.0 is already installed. Add or update the following entries in the existing `ue4ss/Mods/mods.txt`. Preserve all other entries and shared UE4SS settings.
+
+```text
+GA10Durability : 1
+RegeneratingHealthUE4SS : 1
+```
 
 ## Why I made this mod
 

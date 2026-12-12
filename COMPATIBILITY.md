@@ -19,6 +19,17 @@
 - v1.1.0 added guarded property reads, verified writes, diagnostics, and release documentation without intentionally changing that behavior.
 - v1.2.0 adds the external INI interface. Its default configuration is equivalent to the accepted v1.0.1 behavior. Parser and stubbed runtime tests have passed; a focused live regression is still required for the new configuration path and retained protection layer.
 
+## Coexistence with GA-10 Durability
+
+Preliminary in-game testing by the project owner confirmed that Regenerating HULL and GA-10 Durability can run simultaneously when correctly enabled in UE4SS.
+
+- Comprehensive coexistence testing has not been completed.
+- Both mods write to HULL when flying the GA-10. Their effects may interact.
+- Official game modifiers, including Glass Cannon, have not been tested with either script.
+- Compatibility with other HULL-writing mods remains unverified.
+
+Community compatibility reports are welcome via GitHub Issues.
+
 ## Why an update can break the mod
 
 The mod does not use a fixed memory address. It locates the local player through Unreal reflection and reads or writes named Blueprint properties. This is more resilient than a Cheat Engine address scan, but the following internal names and behaviors are still dependencies:
@@ -85,6 +96,10 @@ Attach or paste:
 - Whether the game reaches the menu and mission
 - `ue4ss/UE4SS.log` from a clean reproduction
 - Other enabled gameplay Lua mods
+- Mod version(s)
+- Game difficulty and active official modifiers
+- Relevant Regenerating HULL configuration values
+- Observed behavior and steps to reproduce
 
 Remove unrelated personal paths from the log if desired, but keep the complete lines containing `[RegeneratingHealthUE4SS]` and surrounding Lua errors.
 

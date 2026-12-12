@@ -26,6 +26,9 @@ First public release for Project Wingman, with an in-game verified INI configura
 - Uses Unreal reflection instead of fixed memory addresses.
 - Stops HULL writes and logs a compatibility message when required properties are unavailable or a write cannot be verified.
 
+- Preliminary in-game testing confirmed coexistence with GA-10 Durability when both mods are correctly enabled in UE4SS. Comprehensive testing remains incomplete, and both mods may interact when writing HULL.
+- Official game modifiers, including Glass Cannon, remain untested. Community compatibility reports are welcome via GitHub Issues.
+
 ## Installation
 
 - **All-in-One** is pending confirmation of the redistribution notices required by embedded UE4SS dependencies.

@@ -57,7 +57,16 @@ Windows 首次安装 UE4SS 的玩家请选择 **All-in-One**。已有可用 UE4S
 
 v1.2.0 保留兼容性保护：必需字段无法读取，或 HULL 写入无法验证时，本次出击会立即锁止全部写入，并把原因记入 `UE4SS.log`，不会盲目尝试修改未知对象。详细维护流程见 `COMPATIBILITY.md`。
 
-不要与其他回血、锁血或伤害处理 Lua MOD 同时使用。`GA10Durability` 也会修改 GA-10 的 HULL，两者同时启用时会重叠。
+经开发者初步实机测试，在 UE4SS 中正确启用两个 MOD 后，本 MOD 可以与 [GA-10 Durability](https://github.com/Sian73/project-wingman-ga10-durability) 同时运行，但尚未完成全面兼容性测试。驾驶 GA-10 时，两个 MOD 均会修改 HULL，其效果可能相互影响。
+
+尚未验证 Glass Cannon 等游戏官方突变模式与本 MOD 同时启用时的表现。不建议与其他未经测试的回血、锁血或伤害处理 Lua MOD 同时使用。欢迎通过 [GitHub Issues](https://github.com/Sian73/project-wingman-regenerating-hull-ue4ss/issues) 反馈兼容性问题。
+
+如需同时启用两个 MOD，在已有 UE4SS 4.0.0 的情况下，第二个 MOD 应使用 Standalone 独立包。在现有 `ue4ss/Mods/mods.txt` 中添加或修改以下启用项，保留其他条目及共享 UE4SS 设置。
+
+```text
+GA10Durability : 1
+RegeneratingHealthUE4SS : 1
+```
 
 ## 为什么做这个 MOD
 
