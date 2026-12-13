@@ -11,13 +11,13 @@
 
 "Tested baseline" is not a promise that every later build is compatible. It identifies the exact environment against which a release was verified.
 
-## Verification status at v1.2.0 feature freeze
+## Verification record for v1.2.0
 
-- Sian73 / PARALLAX confirmed the INI interface in-game. This result covers the interface. Clean All-in-One installation and installation into an existing UE4SS setup require separate checks.
-
-- Sian73 / PARALLAX has completed in-game acceptance testing of the v1.0.1 gameplay behavior: healing starts about one second after damage, restores 1 HULL per second below 80, stops at 80, and has no budget.
-- v1.1.0 added guarded property reads, verified writes, diagnostics, and release documentation without intentionally changing that behavior.
-- v1.2.0 adds the external INI interface. Its default configuration is equivalent to the accepted v1.0.1 behavior. Parser and stubbed runtime tests have passed; a focused live regression is still required for the new configuration path and retained protection layer.
+- Sian73 / PARALLAX accepted the original v1.0.1 gameplay behavior in-game: healing starts about one second after damage, restores 1 HULL per second below 80, stops at 80, and has no per-sortie budget.
+- v1.1.0 added guarded property reads, verified writes, diagnostics, and release documentation without intending to change gameplay behavior.
+- v1.2.0 added the external INI interface. Its shipped defaults retain the accepted healing behavior. The maintainer confirmed the INI interface in-game, and parser and stubbed-runtime tests passed.
+- v1.2.0 was published as a stable GitHub Release on 2026-12-11. Publication does not by itself establish that every focused regression scenario or both installation paths below was separately tested. Those checks remain documented for future regression and compatibility reports.
+- Preliminary maintainer in-game testing has confirmed coexistence with GA-10 Durability when both scripts are enabled correctly; exhaustive combined-behavior testing remains outstanding.
 
 ## Coexistence with GA-10 Durability
 
@@ -72,9 +72,9 @@ After every Project Wingman or UE4SS update:
 
 Do not mark a new game build compatible based only on reaching the main menu.
 
-## v1.2.0 focused release regression
+## v1.2.0 focused regression checklist
 
-Run this once on build `16671873` with other HULL-writing Lua mods disabled:
+Use this checklist when reproducing issues or revalidating v1.2.0 on build `16671873`, with other HULL-writing Lua mods disabled. This is a test procedure, not a claim that every item has already passed:
 
 1. Leave `config.ini` at its shipped defaults and confirm the `v1.2.0 loaded`, `config loaded`, player-pawn, and sortie log lines.
 2. Take non-fatal damage below 80 and observe at least three consecutive +1 HULL ticks beginning after about one second.
@@ -84,7 +84,7 @@ Run this once on build `16671873` with other HULL-writing Lua mods disabled:
 6. Restore the shipped `config.ini`, end or restart the mission, and confirm the old sortie stops writing.
 7. Search the complete log for `compatibility guard`, `pawn scan error`, `health update error`, and unexpected `config warning` lines.
 
-If these pass, the previously accepted gameplay behavior plus the configuration and protection layers can be promoted from RC to the final v1.2.0 package.
+Record the game build, enabled mods, observed results, and log evidence before declaring a particular configuration verified. The existing v1.2.0 release is already published; this checklist is retained for regression and maintenance, not as a pending release gate.
 
 ## Information required for an update report
 
